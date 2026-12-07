@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "id": "HS3kQtisGSi1aZjd_9cjX",
+      "email": "sunilbohora1010@gmail.com",
+      "password": "$2b$12$2MRo4cEU.XA9WdW1pqxfQ.4lrC2SBDVbLcOY2.m7amKaaGOTYpNOa"
+    }
+  ],
+  "userData": [
+    {
+      "id": "M-JCOXPijZ5XNMfhcdUZ0",
+      "userId": "HS3kQtisGSi1aZjd_9cjX",
+      "name": "sunil bohora",
+      "data": [
+        {
+          "id": "J4tNNC7tSXRMBhHAF37Uk",
+          "todoName": "Hi, I'm sunil bohora",
+          "dueDate": "2026-12-07",
+          "isComplete": false,
+          "createdAt": "2026-12-07T16:24:20.842Z"
+        }
+      ]
+    }
+  ]
+}
